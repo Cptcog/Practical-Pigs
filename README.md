@@ -8,3 +8,6 @@ Important information:<br><br>
 -Pigs when bred spawn in extra pigs, from 1 to 3 (that is, spawning 2 to 4 piglets)<br>
 -Pigs also drop bits of charcoal which are relabled with the magic of NBT as tallow (please download the resource pack as well, I worked really hard on that...)<br>
 -porkchops can be cooked in a blast furnace to give charcoal as well~ I'd like to rework this as tallow, but I don't think any kind of furnace gives items with NBT data.<br>
+
+THIS PROJECT IS DISCONTINUED. Practical_Pigs 2.0 can be found at
+https://github.com/Cptcog/Practical_Pigs
